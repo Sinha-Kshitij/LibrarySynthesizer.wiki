@@ -6,13 +6,13 @@ If you would like to get involved within the project, have ideas/changes to cont
 
 ***
 #Usage
-In using this application, you would generally begin by adding the source folder of a library in the "Accumulation Sources" section, with the recursive search box checked if the library is contained in multiple subdirectories. The program will automatically find all the headers and sources throughout all folders which are desired to be searched. The definitions of what classifies as headers and sources can be modified in the "Analyze and Synthesize" section by clicking the settings (gear) icon and adding/removing from the definitions as deemed necessary.
+In using this application, you would generally begin by adding the source folder of a library in the _Accumulation Sources_ section, with the recursive search box checked if the library is contained in multiple subdirectories. The program will automatically find all the headers and sources throughout all folders which are desired to be searched. The definitions of what classifies as headers and sources can be modified in the _Analyze and Synthesize_ section by clicking the settings (gear) icon and adding/removing from the definitions as deemed necessary.
 
 ![GUI Sample Picture](https://github.com/Sinha-Kshitij/LibrarySynthesizer/GUI-PictureA.png)
 
-In the "Information Display" section, you can go through the files and find the dependencies of those files and if you have analyzed the files, you can also view the files that fulfill that dependency, if any. In instances where the program is unable to find the files approriate to fulfill the dependencies on its own or has selected the wrong file, you can override the dependency, and assign dependencies beyond the scope of the all current files in the "Dependency Assignment" section.
+In the _Information Display_ section, you can go through the files and find the dependencies of those files and if you have analyzed the files, you can also view the files that fulfill that dependency, if any. In instances where the program is unable to find the files approriate to fulfill the dependencies on its own or has selected the wrong file, you can override the dependency, and assign dependencies beyond the scope of the all current files in the _Dependency Assignment_ section.
 
-Note when the program searches for viable candidates to fulfill the dependencies, it looks only within the set of files currently under examination, a set defined by all the files in "Accumulation Sources" section.
+Note when the program searches for viable candidates to fulfill the dependencies, it looks only within the set of files currently under examination, a set defined by all the files in _Accumulation Sources_ section.
 
 ***
 #Examples of Usage
